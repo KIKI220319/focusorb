@@ -8,49 +8,122 @@
   <body>
 <header>
     <strong>FocusOrb</strong>
-    <nav>
-        <a href="#">Features</a>
-        <a href="#">Pricing</a>
-        <a href="#">Sign in</a>
+    <nav aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#waitlist">Join the beta</a>
     </nav>
 </header>
 <main>
-    <section>
-        <h1>Stop chasing pings. Start shipping in focused sessions.</h1>
+    <section aria-labelledby="hero-title">
+        <h1 id="hero-title">Stop chasing pings. Start shipping in focused sessions.</h1>
         <p>
-            FocusOrb replaces scattered pings and to-do lists with structured focus sessions for small teams. Start a timer, tell your team you are heads-down, and <span> get two hours of real work done before lunch</span>. Every session is saved, so you can see where your time actually goes.
+            FocusOrb replaces scattered pings and to-do lists with structured focus sessions for small teams.
+            Start a timer, tell your team you are heads-down, and <span> get two hours of real work done before lunch</span>. 
+            Every session is saved, so you can see where your time actually goes.
         </p>
-    <a href="#">Start for free</a>
+    <a href="#waitlist">Start for free</a>
 </section>
-<section>
-  <h2>Why teams use FocusOrb</h2>
-  <ul>
-    <li>
-      <strong>Focus session timer.</strong> Start a 25-minute session in one
-      click and let your team know you are not available.
-    </li>
-    <li>
-      <strong>Shared team dashboard.</strong> See who is in a session right now,
-      so you know when to ask and when to wait.
-    </li>
-    <li>
-      <strong>Weekly progress report.</strong> Every Monday, a summary of your
-      focused hours and what you shipped with them.
-    </li>
-  </ul>
+<section id="features" aria-labelledby="features-title">
+  <h2 id="features-title">Why teams use FocusOrb</h2>
+  <article>
+    <h3>Focus session timer</h3>
+    <p>Start a 25-minute session in one click and let your team know you are not available.</p>
+</article>
+<article>
+  <h3>Shared team dashboard</h3>
+  <p>See who is in a session right now, so you know when to ask and when to wait.</p>
+  </article>
+  <article>
+    <h3>Weekly progress report</h3>
+     <p>Every Monday, a summary of your focused hours and what you shipped with them.</p>
+  </article>
 </section>
-<section>
-  <h2>Join the beta</h2>
-  <p>
-    We are opening FocusOrb to a small group of teams first. Reserve your spot
-    and get free access during the whole beta.
-  </p>
-  <a href="#">Join the waitlist</a>
-</section>
-</main>
+  <section aria-labelledby="voices-title">
+        <h2 id="voices-title">What early users say</h2>
+        <figure>
+          <blockquote>
+            <p>Our weekly meetings went from 45 minutes to 10 once everyone had a shared focus log.</p>
+          </blockquote>
+          <figcaption>Zara, founder of a climate marketplace</figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            <p>Investors stopped asking for mid-sprint status decks. The weekly report handled it.</p>
+          </blockquote>
+          <figcaption>Noah, AI ops lead</figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            <p>After three months, meeting debt dropped by 40%. That is the only metric the board cares about.</p>
+          </blockquote>
+          <figcaption>Mei, Head of Ops</figcaption>
+        </figure>
+      </section>
+            <section id="pricing" aria-labelledby="pricing-title">
+        <h2 id="pricing-title">Simple pricing</h2>
+        <dl>
+          <dt>Explorer</dt>
+          <dd>Free forever.</dd>
+          <dd>Up to 3 team members.</dd>
+          <dd>Focus session timer.</dd>
+          <dt>Collective</dt>
+          <dd>$12 per seat per month.</dd>
+          <dd>Unlimited members.</dd>
+          <dd>Shared dashboard and weekly reports.</dd>
+        </dl>
+      </section>
+      <section id="waitlist" aria-labelledby="beta-title">
+        <h2 id="beta-title">Join the beta</h2>
+        <p>
+          We are opening FocusOrb to a small group of teams first. Reserve your spot
+          and get free access during the whole beta.
+        </p>
+        <form>
+          <fieldset>
+            <legend>Your details</legend>
+            <p>
+              <label for="fullname">Full name</label>
+              <input id="fullname" name="fullname" type="text" autocomplete="name" required />
+            </p>
+            <p>
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </p>
+            <p>
+              <label for="role">Your role</label>
+              <select id="role" name="role" required>
+                <option value="">Select a role</option>
+                <option value="founder">Founder</option>
+                <option value="operator">Operator</option>
+                <option value="engineer">Engineer</option>
+                <option value="designer">Designer</option>
+              </select>
+            </p>
+            <p>
+              <label for="team">Tell us about your team (optional)</label>
+              <textarea id="team" name="team" rows="3"></textarea>
+            </p>
+            <p id="beta-ack-help">
+              Beta participants commit to weekly check-ins and honest feedback during the
+              three-month pilot.
+            </p>
+            <p>
+              <input id="beta-ack" name="beta_ack" type="checkbox" aria-describedby="beta-ack-help" required />
+              <label for="beta-ack">I understand the beta obligations.</label>
+            </p>
+          </fieldset>
+          <button type="submit">Reserve beta seat</button>
+        </form>
+      </section>
+     </main>
 
-<footer>
-  <p>FocusOrb &copy; 2026</p>
-</footer>
+    <footer>
+      <nav aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <p><small>&copy; 2026 FocusOrb</small></p>
+    </footer>
   </body>
 </html>
