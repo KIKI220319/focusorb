@@ -3,83 +3,82 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FocusOrb · Deep work timer for builders</title>
+    <title>FocusOrb</title>
+    <link rel="stylesheet" href="styles/main.css" />
   </head>
   <body>
-<header>
-    <strong>FocusOrb</strong>
-    <nav aria-label="Main">
+    <header class="site-header">
+      <strong class="brand">FocusOrb</strong>
+      <nav class="site-nav" aria-label="Main">
         <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
         <a href="#waitlist">Join the beta</a>
-    </nav>
-</header>
-<main>
-    <section aria-labelledby="hero-title">
-        <h1 id="hero-title">Stop chasing pings. Start shipping in focused sessions.</h1>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Block the noise. Ship more.</h1>
         <p>
-            FocusOrb replaces scattered pings and to-do lists with structured focus sessions for small teams.
-            Start a timer, tell your team you are heads-down, and <span> get two hours of real work done before lunch</span>. 
-            Every session is saved, so you can see where your time actually goes.
+          FocusOrb helps small teams replace scattered pings with structured focus sessions.
+          Set a daily goal, log your deep work blocks, and share
+          <span>a weekly report your whole team actually reads</span>.
         </p>
-    <a href="#waitlist">Start for free</a>
-</section>
-<section id="features" aria-labelledby="features-title">
-  <h2 id="features-title">Why teams use FocusOrb</h2>
-  <article>
-    <h3>Focus session timer</h3>
-    <p>Start a 25-minute session in one click and let your team know you are not available.</p>
-</article>
-<article>
-  <h3>Shared team dashboard</h3>
-  <p>See who is in a session right now, so you know when to ask and when to wait.</p>
-  </article>
-  <article>
-    <h3>Weekly progress report</h3>
-     <p>Every Monday, a summary of your focused hours and what you shipped with them.</p>
-  </article>
-</section>
-  <section aria-labelledby="voices-title">
+        <a class="cta" href="#waitlist">Start for free</a>
+      </section>
+
+      <section id="features" class="features" aria-labelledby="features-title">
+        <h2 id="features-title">What FocusOrb does</h2>
+        <article class="feature-card">
+          <h3>Focus session timer</h3>
+          <p>Block distractions and commit to one task at a time.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Shared team dashboard</h3>
+          <p>See everyone's focus score in one place, no meeting needed.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Weekly progress report</h3>
+          <p>Auto-generated every Friday, ready to share with stakeholders.</p>
+        </article>
+      </section>
+
+      <section class="testimonials" aria-labelledby="voices-title">
         <h2 id="voices-title">What early users say</h2>
-        <figure>
+        <figure class="testimonial">
           <blockquote>
-            <p>Our weekly meetings went from 45 minutes to 10 once everyone had a shared focus log.</p>
+            <p>Our weekly standups shrank from 45 minutes to 10 once everyone had a shared focus log.</p>
           </blockquote>
-          <figcaption>Zara, founder of a climate marketplace</figcaption>
+          <figcaption>Zara, climate marketplace founder</figcaption>
         </figure>
-        <figure>
+        <figure class="testimonial">
           <blockquote>
-            <p>Investors stopped asking for mid-sprint status decks. The weekly report handled it.</p>
+            <p>Investors stopped asking for status decks mid-sprint. The weekly report handled it.</p>
           </blockquote>
           <figcaption>Noah, AI ops lead</figcaption>
         </figure>
-        <figure>
+        <figure class="testimonial">
           <blockquote>
-            <p>After three months, meeting debt dropped by 40%. That is the only metric the board cares about.</p>
+            <p>Three months in, meeting debt is down 40%. That is the only metric the board cares about.</p>
           </blockquote>
           <figcaption>Mei, Head of Ops</figcaption>
         </figure>
       </section>
-            <section id="pricing" aria-labelledby="pricing-title">
+
+      <section id="pricing" class="pricing" aria-labelledby="pricing-title">
         <h2 id="pricing-title">Simple pricing</h2>
-        <dl>
+        <dl class="pricing-list">
           <dt>Explorer</dt>
-          <dd>Free forever.</dd>
-          <dd>Up to 3 team members.</dd>
-          <dd>Focus session timer.</dd>
+          <dd>Free forever. Up to 3 team members. Focus session timer.</dd>
           <dt>Collective</dt>
-          <dd>$12 per seat per month.</dd>
-          <dd>Unlimited members.</dd>
-          <dd>Shared dashboard and weekly reports.</dd>
+          <dd>$12 per seat per month. Unlimited members. Shared dashboard and weekly reports.</dd>
         </dl>
       </section>
-      <section id="waitlist" aria-labelledby="beta-title">
-        <h2 id="beta-title">Join the beta</h2>
-        <p>
-          We are opening FocusOrb to a small group of teams first. Reserve your spot
-          and get free access during the whole beta.
-        </p>
-        <form>
+
+      <section id="waitlist" class="waitlist" aria-labelledby="waitlist-title">
+        <h2 id="waitlist-title">Join the beta</h2>
+        <p>We are opening early access to 200 teams next week. Reserve your spot before outreach starts.</p>
+        <form class="waitlist-form">
           <fieldset>
             <legend>Your details</legend>
             <p>
@@ -104,26 +103,25 @@
               <label for="team">Tell us about your team (optional)</label>
               <textarea id="team" name="team" rows="3"></textarea>
             </p>
-            <p id="beta-ack-help">
-              Beta participants commit to weekly check-ins and honest feedback during the
-              three-month pilot.
-            </p>
+            <p id="beta-info">Beta participants commit to weekly check-ins and honest feedback during the three-month pilot.</p>
             <p>
-              <input id="beta-ack" name="beta_ack" type="checkbox" aria-describedby="beta-ack-help" required />
-              <label for="beta-ack">I understand the beta obligations.</label>
+              <label class="consent">
+                <input type="checkbox" name="beta_ack" aria-describedby="beta-info" required />
+                I understand the beta obligations.
+              </label>
             </p>
           </fieldset>
-          <button type="submit">Reserve beta seat</button>
+          <button class="cta" type="submit">Reserve beta seat</button>
         </form>
       </section>
-     </main>
+    </main>
 
-    <footer>
-      <nav aria-label="Footer">
+    <footer class="site-footer">
+      <nav class="footer-nav" aria-label="Footer">
         <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
       </nav>
-      <p><small>&copy; 2026 FocusOrb</small></p>
+      <p class="copyright"><small>&copy; 2026 FocusOrb</small></p>
     </footer>
   </body>
 </html>
