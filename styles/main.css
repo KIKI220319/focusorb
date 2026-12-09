@@ -182,3 +182,84 @@ section {
   font-size: 0.875rem;
   color: #62657a;
 }
+
+/* Layout: Flexbox and Grid */
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.site-nav a {
+  color: #121423;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: #7c3aed;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.features h2 {
+  grid-column: 1 / -1;
+}
+.testimonials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.testimonials h2 {
+  flex-basis: 100%;
+}
+
+.testimonial {
+  flex: 1 1 280px;
+}
+
+.pricing-list {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem 1.5rem;
+}
+
+.pricing-list dd {
+  margin-bottom: 0;
+}
+
+.site-nav a,
+.footer-nav a {
+  color: #121423;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.footer-nav a:hover {
+  color: #7c3aed;
+}
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
